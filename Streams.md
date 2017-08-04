@@ -1,4 +1,4 @@
-# Streams
+# Intro
 
 In the `Xenon` language, streams are the most basic unit of data. In fact, everything is a stream. Streams allow data and values to be easily manipulated and changed very quickly.
 
